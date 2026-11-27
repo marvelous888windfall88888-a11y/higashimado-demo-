@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marvelous888windfall88888-a11y.github.io/higashimado-demo-/sitemap.xml
